@@ -68,7 +68,13 @@ flowchart LR
 
 ## Screenshots
 
-> Screenshots will be added here.
+<p align="center"><img src="screenshots/bill-of-quantities.png" alt="Bill of quantities with the comparison to the contractor's figures" width="90%"></p>
+<p align="center"><i>Bill of quantities: each item with its quantity, price, status and the comparison to the contractor's own figures</i></p>
+
+<p align="center"><img src="screenshots/contractor-rules.png" alt="Contractor working rules" width="90%"></p>
+<p align="center"><i>The contractor's working rules: each with a value, a scope, a type and a source</i></p>
+
+> Names, addresses and amounts in the screenshots are sample data.
 
 ## Tech stack
 
